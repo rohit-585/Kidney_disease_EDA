@@ -115,6 +115,3 @@ Kidney-disease-EDA/
 - Prepared the dataset for future predictive modeling.
 ---
 
-## License
-
-This project is intended for educational and learning purposes.
